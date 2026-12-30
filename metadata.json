@@ -1,0 +1,6 @@
+{
+  "name": "Battery Sense",
+  "description": "Universal wearable battery monitor, consumption analyzer, and behavioral battery health estimator with Web Bluetooth GATT support, OLED Material 3 interface, and native Android Kotlin architecture blueprint.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
